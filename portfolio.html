@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harshitha Manukonda | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f7fa;
+color:#333;
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+background:#ffffff;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+box-shadow:0 3px 10px rgba(0,0,0,.1);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#0077ff;
+}
+
+nav a{
+text-decoration:none;
+margin-left:25px;
+color:#333;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#0077ff;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:100px 8%;
+background:linear-gradient(135deg,#0077ff,#00bcd4);
+color:white;
+}
+
+.hero-content{
+display:flex;
+align-items:center;
+gap:60px;
+flex-wrap:wrap;
+}
+
+.hero img{
+width:320px;
+height:320px;
+border-radius:50%;
+object-fit:cover;
+border:8px solid white;
+box-shadow:0 20px 40px rgba(0,0,0,.3);
+}
+
+.hero-text h1{
+font-size:48px;
+margin-bottom:10px;
+}
+
+.hero-text h2{
+font-size:30px;
+color:#ffe082;
+margin-bottom:20px;
+height:40px;
+}
+
+.hero-text p{
+font-size:18px;
+line-height:1.8;
+max-width:600px;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:14px 30px;
+background:white;
+color:#0077ff;
+text-decoration:none;
+font-weight:bold;
+border-radius:40px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+}
+
+section{
+padding:90px 10%;
+}
+
+.title{
+font-size:36px;
+text-align:center;
+margin-bottom:50px;
+color:#0077ff;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#0077ff;
+}
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.skill{
+background:white;
+padding:20px;
+text-align:center;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.4s;
+}
+
+.skill:hover{
+transform:translateY(-8px);
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.project{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.4s;
+}
+
+.project:hover{
+transform:translateY(-8px);
+}
+
+.project h3{
+color:#0077ff;
+margin-bottom:10px;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+font-size:18px;
+margin:12px;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+@media(max-width:900px){
+
+.hero-content{
+flex-direction:column;
+text-align:center;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+.hero img{
+width:250px;
+height:250px;
+}
+
+.hero-text h1{
+font-size:36px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Harshitha</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+
+<section class="hero">
+
+<div class="hero-content">
+
+<img src="harshithapic1.jpg">
+
+<div class="hero-text">
+
+<h1>Harshitha Manukonda</h1>
+
+<h2 id="typing"></h2>
+
+<p>
+Information Technology graduate with a strong foundation in programming,
+web development, machine learning, and problem solving.
+Passionate about creating modern web applications and continuously learning
+new technologies.
+</p>
+
+<a href="#contact" class="btn">Contact Me</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="about">
+
+<div class="card">
+
+<h3>Who Am I?</h3>
+
+<p>
+
+I'm Harshitha Manukonda, an Information Technology student with hands-on
+experience in Full Stack Web Development, Machine Learning and Database
+Management.
+
+I enjoy building user-friendly applications and solving real-world problems
+through technology.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Career Objective</h3>
+
+<p>
+
+Seeking an opportunity where I can apply my technical skills,
+learn from experienced professionals,
+and contribute to innovative software solutions while growing as a developer.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="education">
+
+<h2 class="title">Education</h2>
+
+<div class="projects">
+
+<div class="project">
+<h3>B.Tech (IT)</h3>
+<p>Vignan's Foundation for Science, Technology & Research</p>
+<p>2022 - 2026</p>
+<p><b>CGPA:</b> 8.0</p>
+</div>
+
+<div class="project">
+<h3>Intermediate</h3>
+<p>Narayana Junior College</p>
+<p>2020 - 2022</p>
+<p><b>CGPA:</b> 9.5</p>
+</div>
+
+<div class="project">
+<h3>SSC</h3>
+<p>Pragati Talent School</p>
+<p>2019 - 2020</p>
+<p><b>CGPA:</b> 9.87</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="skills">
+
+<h2 class="title">Technical Skills</h2>
+
+<div class="skills">
+
+<div class="skill">
+<h3>Languages</h3>
+<p>C<br>Java<br>Python</p>
+</div>
+
+<div class="skill">
+<h3>Frontend</h3>
+<p>HTML<br>CSS<br>JavaScript</p>
+</div>
+
+<div class="skill">
+<h3>Database</h3>
+<p>MySQL<br>MongoDB</p>
+</div>
+
+<div class="skill">
+<h3>Tools</h3>
+<p>Git<br>VS Code<br>Google Colab</p>
+</div>
+
+<div class="skill">
+<h3>Coursework</h3>
+<p>DSA<br>Machine Learning<br>DBMS<br>Operating Systems</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="projects">
+
+<h2 class="title">Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+
+<h3>Online Fitness Tracker</h3>
+
+<p>
+
+Developed a responsive web application that provides workout
+and food recommendations based on user inputs.
+
+</p>
+
+</div>
+
+<div class="project">
+
+<h3>Lingua Master</h3>
+
+<p>
+
+A multilingual accessibility tool capable of Text-to-Speech,
+Summarization and Language Translation.
+
+</p>
+
+</div>
+
+<div class="project">
+
+<h3>Pneumonia Detection</h3>
+
+<p>
+
+Deep Learning project using CNN, ResNet-50 and DenseNet-121
+for Chest X-ray image classification with nearly 90% accuracy.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section>
+
+<h2 class="title">Achievements</h2>
+
+<div class="projects">
+
+<div class="project">
+AICTE-CISCO Certification in Networking
+</div>
+
+<div class="project">
+NPTEL Certification in IoT & Industrial IoT
+</div>
+
+<div class="project">
+2nd Prize in Badminton & Tug of War
+</div>
+
+</div>
+
+</section>
+
+
+<section id="contact">
+
+<h2 class="title">Contact</h2>
+
+<div class="contact">
+
+<p><b>Name:</b> Harshitha Manukonda</p>
+
+<p><b>Email:</b> harshitamanukonda80@gmail.com</p>
+
+<p><b>Phone:</b> +91 9573248420</p>
+
+<p>
+<b>LinkedIn:</b>
+<a href="https://www.linkedin.com/in/harshitha-manukonda/" target="_blank" class="btn">
+Visit My LinkedIn
+</a>
+</p>
+
+</div>
+
+</section>
+
+
+<footer>
+
+© 2026 Harshitha Manukonda | Portfolio
+
+</footer>
+
+<script>
+
+const text="Aspiring Full Stack Developer";
+let i=0;
+
+function typing(){
+
+if(i<text.length){
+
+document.getElementById("typing").innerHTML+=text.charAt(i);
+
+i++;
+
+setTimeout(typing,90);
+
+}
+
+}
+
+typing();
+
+</script>
+
+</body>
+</html>
